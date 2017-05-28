@@ -30,6 +30,7 @@ There's a full list of parsers, clients, and servers at [awesome-vector-tiles](h
 
 - [Paul Norman's review of vector tile servers](http://www.paulnorman.ca/blog/2016/11/serving-vector-tiles/)
 - [Tegola](http://tegola.io/) (Written in Go, actively maintained. Very fast serving of MVTs. Doesn't do anything advanced like simplification or removing invisible features and redundant coordinates yet [unless thats in MVT?])
+- [t-rex](https://github.com/pka/t-rex) Like Tegola, but written in Rust.
 - [Javi Santana's approach to serving tiles directly from PostGIS](http://javisantana.com/2015/03/22/vector-tiles.html) (c.f. [cartodb-postgresql](https://github.com/CartoDB/cartodb-postgresql/blob/091aea088e1d37290dbac9d602256d0ececd50bb/scripts-available/CDB_XYZ.sql))
 - [Utilery](https://github.com/tilery/utilery) (Python-based and no longer active, but had some good optimisation smarts)
 - [PGRestAPI](https://github.com/spatialdev/PGRestAPI) (Node.js REST API for PostGres Spatial Entities. AKA: SpatialServer - c.f. [Self-hosting Mapbox vector tiles](http://gis.stackexchange.com/questions/125037/self-hosting-mapbox-vector-tiles))
